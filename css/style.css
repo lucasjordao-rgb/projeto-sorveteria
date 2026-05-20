@@ -1,0 +1,323 @@
+/* ========== RESET & BASE ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(145deg, #fff7ef 0%, #ffefdc 100%);
+    font-family: 'Inter', sans-serif;
+    color: #2e241f;
+    scroll-behavior: smooth;
+}
+
+/* Container principal */
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Cores napolitanas - variáveis */
+:root {
+    --morango: #f2a07e;
+    --baunilha: #f9e4b7;
+    --chocolate: #8b5a2b;
+    --creme-claro: #fff1e0;
+    --accento: #c97e5a;
+    --texto-escuro: #2c1e16;
+    --cartao-bg: rgba(255, 248, 240, 0.85);
+}
+
+/* ========== NAVBAR ========== */
+.navbar {
+    background: rgba(255, 245, 235, 0.96);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 16px 0;
+    border-bottom: 1px solid #ffdec2;
+}
+
+.nav-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    width: 48px;
+    height: 48px;
+    background: #f0c9a3;
+    border-radius: 60% 40% 50% 50% / 45% 40% 60% 55%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.05);
+}
+
+.logo-icon i {
+    font-size: 28px;
+    color: #a55325;
+}
+
+.logo-text h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.7rem;
+    letter-spacing: -0.5px;
+    color: #a34e22;
+}
+
+.logo-text p {
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    color: #b95f32;
+}
+
+/* ========== ATALHOS (CATEGORIAS) ========== */
+.cat-shortcuts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+}
+
+.cat-btn {
+    background: rgba(242, 160, 126, 0.18);
+    padding: 8px 18px;
+    border-radius: 60px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: #774822;
+    transition: 0.2s;
+    cursor: pointer;
+    border: none;
+    font-family: 'Inter', sans-serif;
+}
+
+.cat-btn i {
+    margin-right: 6px;
+    font-size: 0.8rem;
+}
+
+.cat-btn:hover,
+.cat-btn.active {
+    background: #e68a5e;
+    color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* ========== MANTRA ========== */
+.mantra-wrapper {
+    display: flex;
+    justify-content: center;
+    margin: 32px 0 24px;
+}
+
+.mantra {
+    text-align: center;
+    font-style: italic;
+    font-size: 1.25rem;
+    font-weight: 400;
+    font-family: 'Playfair Display', serif;
+    color: #b45f35;
+    background: #fff3e6;
+    padding: 14px 28px;
+    border-radius: 60px;
+    display: inline-block;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* ========== CARDÁPIO ========== */
+.menu-section {
+    margin: 48px 0 32px;
+}
+
+.section-title {
+    font-size: 1.9rem;
+    font-weight: 600;
+    border-left: 8px solid #e68a5e;
+    padding-left: 20px;
+    margin-bottom: 28px;
+    color: #3a281f;
+}
+
+.section-title i {
+    margin-right: 12px;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 28px;
+}
+
+.card-item {
+    background: var(--cartao-bg);
+    border-radius: 32px;
+    padding: 20px;
+    transition: all 0.25s ease;
+    border: 1px solid #ffe1ca;
+    box-shadow: 0 8px 18px rgba(92, 52, 22, 0.05);
+}
+
+.card-item:hover {
+    transform: translateY(-5px);
+    border-color: #f3bf9a;
+    box-shadow: 0 18px 28px -12px rgba(92, 52, 22, 0.15);
+}
+
+.product-name {
+    font-size: 1.45rem;
+    font-weight: 700;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    margin-bottom: 8px;
+    gap: 10px;
+}
+
+.product-price {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #b94b1a;
+    background: #fff0e4;
+    padding: 4px 12px;
+    border-radius: 50px;
+    font-family: monospace;
+}
+
+.product-desc {
+    color: #5b3e2c;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    margin: 12px 0 8px;
+}
+
+.product-cat-badge {
+    display: inline-block;
+    background: #eedbcb;
+    font-size: 0.7rem;
+    padding: 4px 12px;
+    border-radius: 40px;
+    font-weight: 500;
+    color: #8b4a26;
+}
+
+/* ========== FOOTER ========== */
+footer {
+    background: #2a201b;
+    margin-top: 70px;
+    padding: 40px 0 30px;
+    color: #f8e2cf;
+    border-radius: 40px 40px 0 0;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.footer-info h4,
+.footer-dev h4 {
+    font-weight: 600;
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+    color: #ffceaa;
+}
+
+.footer-info p,
+.footer-dev p {
+    margin: 8px 0;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-dev i,
+.footer-info i {
+    width: 24px;
+}
+
+hr {
+    margin: 24px 0 16px;
+    border-color: #4c3224;
+}
+
+.copy {
+    text-align: center;
+    font-size: 0.8rem;
+    opacity: 0.7;
+}
+
+/* ========== SCROLL TOP BUTTON ========== */
+.scroll-top {
+    position: fixed;
+    bottom: 24px;
+    right: 20px;
+    background: #e68a5e;
+    color: white;
+    width: 42px;
+    height: 42px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    opacity: 0;
+    transition: 0.2s;
+    pointer-events: none;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+    z-index: 99;
+}
+
+.scroll-top.show {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.scroll-top:hover {
+    background: #c55a32;
+    transform: scale(1.05);
+}
+
+/* ========== RESPONSIVIDADE ========== */
+@media (max-width: 780px) {
+    .nav-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .cat-shortcuts {
+        justify-content: center;
+        margin-top: 10px;
+    }
+
+    .section-title {
+        font-size: 1.6rem;
+    }
+    
+    .product-name {
+        font-size: 1.2rem;
+    }
+    
+    .product-price {
+        font-size: 1.1rem;
+    }
+}
